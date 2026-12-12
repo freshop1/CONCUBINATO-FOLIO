@@ -40,7 +40,16 @@ const FOLIOS_VALIDOS = {
     numeroHijos: "1",
     estadoEmision: "CIUDAD DE MÉXICO",
     estatus: "CONSTANCIA VALIDADA"
-  }
+   },
+  "160920012212198820072021": {
+    folio: "160920012212198820072021",
+    nombreConcubinos: "XIMENA VIANEY GARCIA HERNANDEZ Y FABIAN PEREZ RICO",
+    direccionConcubinos: "INSURGENTES SUR #890, BENITO JUÁREZ, CDMX",
+    tiempoConvivencia: "9 AÑOS",
+    numeroHijos: "1",
+    estadoEmision: "ESTADO DE MÉXICO",
+    estatus: "CONSTANCIA VALIDADA"
+    },
 };
 
 const folioInput = document.getElementById("folioInput");
