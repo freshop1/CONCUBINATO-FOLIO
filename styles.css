@@ -1,0 +1,350 @@
+:root {
+  --primary: #7c1d30;
+  --primary-dark: #4a0f1b;
+  --primary-soft: #96283e;
+  --sand-light: #f9efc7;
+  --sand-base: #f2df9b;
+  --sand-mid: #e6cb73;
+  --sand-border: #c9a74e;
+  --text-guinda: #6b1627;
+  --text-dark: #3b121a;
+  --text-muted: #693b2c;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+  min-height: 100vh;
+  background: linear-gradient(180deg, var(--sand-light) 0%, var(--sand-base) 50%, var(--sand-mid) 100%);
+  color: var(--primary);
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+.topbar {
+  background-color: var(--sand-base);
+  border-top: 6px solid var(--primary);
+  border-bottom: 1.5px solid var(--sand-border);
+  padding: 12px 16px;
+}
+
+.topbar-inner {
+  max-width: 440px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.badge {
+  background-color: var(--sand-light);
+  border: 1.5px solid var(--primary);
+  border-radius: 999px;
+  padding: 3px 10px;
+  font-size: 0.68rem;
+  font-weight: 800;
+  color: var(--primary);
+  letter-spacing: 0.03em;
+}
+
+.topbar-title {
+  font-size: 0.8rem;
+  font-weight: 800;
+  color: var(--primary-dark);
+  letter-spacing: 0.05em;
+}
+
+.container {
+  max-width: 440px;
+  margin: 0 auto;
+  padding: 24px 16px 48px;
+}
+
+.hero-section {
+  text-align: center;
+  margin-bottom: 24px;
+}
+
+.avatar-container {
+  width: 100px;
+  height: 100px;
+  margin: 0 auto 16px;
+  border-radius: 50%;
+  box-shadow: 0 6px 16px rgba(74, 15, 27, 0.18);
+}
+
+.avatar-svg {
+  width: 100%;
+  height: 100%;
+}
+
+h1 {
+  font-size: 1.6rem;
+  font-weight: 800;
+  color: var(--primary);
+  line-height: 1.25;
+  margin-bottom: 6px;
+}
+
+.subtitle {
+  font-size: 1rem;
+  color: var(--primary-dark);
+  font-weight: 700;
+  margin-bottom: 12px;
+}
+
+.welcome {
+  font-size: 0.92rem;
+  color: var(--text-muted);
+  font-weight: 600;
+}
+
+.card {
+  background-color: var(--sand-light);
+  color: var(--primary);
+  border: 1.5px solid var(--sand-border);
+  padding: 24px 20px;
+  border-radius: 12px;
+  box-shadow: 0 10px 24px rgba(74, 15, 27, 0.14);
+  margin-bottom: 24px;
+}
+
+.card h2 {
+  font-size: 1.4rem;
+  font-weight: 800;
+  color: var(--primary);
+  margin-bottom: 12px;
+  text-align: center;
+}
+
+.field-label {
+  display: block;
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--primary-dark);
+  margin-bottom: 6px;
+}
+
+.helper-text {
+  font-size: 0.82rem;
+  color: var(--text-muted);
+  line-height: 1.4;
+  margin-bottom: 16px;
+}
+
+.search-box {
+  display: flex;
+  background-color: var(--sand-base);
+  border-radius: 999px;
+  padding: 4px;
+  box-shadow: 0 3px 10px rgba(74, 15, 27, 0.12);
+  border: 1.5px solid var(--primary);
+}
+
+.search-box input {
+  flex: 1;
+  min-width: 0;
+  background: transparent;
+  border: none;
+  color: var(--primary-dark);
+  font-weight: 600;
+  padding: 10px 16px;
+  font-size: 0.95rem;
+  outline: none;
+}
+
+.search-box input::placeholder {
+  color: var(--text-muted);
+  font-weight: 500;
+}
+
+.search-box button {
+  background-color: var(--primary);
+  color: var(--sand-light);
+  border: none;
+  border-radius: 999px;
+  padding: 10px 18px;
+  font-size: 0.9rem;
+  font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.search-box button:hover {
+  background-color: var(--primary-dark);
+}
+
+.search-icon {
+  width: 16px;
+  height: 16px;
+}
+
+.result {
+  margin-top: 14px;
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--primary);
+  text-align: center;
+}
+
+.footer {
+  text-align: center;
+  margin-top: 32px;
+}
+
+.footer-brand {
+  font-family: Georgia, serif;
+  font-size: 1.35rem;
+  font-weight: bold;
+  letter-spacing: 0.05em;
+  color: var(--primary);
+  margin-bottom: 6px;
+}
+
+.footer-meta {
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--text-muted);
+  display: inline-flex;
+  align-items: center;
+}
+
+.modal-backdrop[hidden] {
+  display: none;
+}
+
+.modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(74, 15, 27, 0.58);
+  backdrop-filter: blur(4px);
+  display: grid;
+  place-items: center;
+  padding: 16px;
+  z-index: 999;
+}
+
+.modal-card {
+  width: 100%;
+  max-width: 400px;
+  background: var(--sand-light);
+  color: var(--primary);
+  border-radius: 16px;
+  padding: 24px 20px;
+  text-align: center;
+  box-shadow: 0 20px 40px rgba(74, 15, 27, 0.3);
+  border: 2px solid var(--primary);
+}
+
+.modal-badge {
+  display: inline-block;
+  background: var(--primary);
+  color: var(--sand-light);
+  font-size: 0.65rem;
+  font-weight: 800;
+  padding: 4px 10px;
+  border-radius: 999px;
+  letter-spacing: 0.06em;
+}
+
+.modal-icon {
+  width: 56px;
+  height: 56px;
+  margin: 14px auto;
+  border-radius: 50%;
+  background-color: var(--sand-base);
+  border: 2px solid var(--primary);
+  color: var(--primary);
+  display: grid;
+  place-items: center;
+}
+
+.modal-icon svg {
+  width: 26px;
+  height: 26px;
+}
+
+.modal-card h2 {
+  color: var(--primary);
+  font-size: 1.35rem;
+  font-weight: 800;
+  margin-bottom: 16px;
+}
+
+.modal-list {
+  text-align: left;
+  border-top: 1px solid var(--sand-border);
+  margin-bottom: 16px;
+}
+
+.modal-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 12px;
+  padding: 10px 4px;
+  border-bottom: 1px solid var(--sand-border);
+  font-size: 0.84rem;
+}
+
+.modal-row dt {
+  color: var(--text-muted);
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+.modal-row dd {
+  font-weight: 800;
+  color: var(--primary-dark);
+  text-align: right;
+}
+
+.modal-note {
+  background: var(--sand-base);
+  border: 1px solid var(--sand-border);
+  border-left: 4px solid var(--primary);
+  border-radius: 6px;
+  padding: 10px 12px;
+  font-size: 0.78rem;
+  font-weight: 600;
+  color: var(--primary-dark);
+  text-align: left;
+  line-height: 1.4;
+  margin-bottom: 18px;
+}
+
+.note-tag {
+  display: inline-block;
+  font-weight: 800;
+  font-size: 0.65rem;
+  background: var(--primary);
+  color: var(--sand-light);
+  padding: 1px 6px;
+  border-radius: 3px;
+  margin-right: 6px;
+}
+
+.modal-close {
+  width: 100%;
+  background-color: var(--primary);
+  color: var(--sand-light);
+  border: none;
+  border-radius: 8px;
+  padding: 12px;
+  font-size: 0.95rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background-color 0.2s;
+}
+
+.modal-close:hover {
+  background-color: var(--primary-dark);
+}
