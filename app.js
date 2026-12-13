@@ -50,6 +50,15 @@ const FOLIOS_VALIDOS = {
     estadoEmision: "ESTADO DE MÉXICO",
     estatus: "CONSTANCIA VALIDADA"
     },
+   "63827390102137617257": {
+    folio: "63827390102137617257",
+    nombreConcubinos: "ADOLFO RODRÍGUEZ JIMÉNEZ Y JENIFER GUADALUPE SERRANO SALCEDO",
+    direccionConcubinos: "LIVERPOOL 313-5 INT-C",
+    tiempoConvivencia: "X AÑOS",
+    numeroHijos: "0",
+    estadoEmision: "JALISCO",
+    estatus: "CONSTANCIA VALIDADA"
+    },
 };
 
 const folioInput = document.getElementById("folioInput");
