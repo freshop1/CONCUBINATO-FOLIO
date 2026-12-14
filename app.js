@@ -61,7 +61,7 @@ const FOLIOS_VALIDOS = {
     },
    "96543678567123458754": {
     folio: "96543678567123458754",
-    nombreConcubinos: "JULIAN HERNÁNDEZ HEREDIA Y VALERIA PRADO GUTIÉREZ",
+    nombreConcubinos: "JULIAN HERNÁNDEZ HEREDIA Y VALERIA PRADO GUTIÉRREZ",
     direccionConcubinos: "ANA MARIA GALLAGA 4926 A , COLONIA NUEVA SANTA MARIA,TLAQUEPAQUE JALISCO",
     tiempoConvivencia: "15 AÑOS",
     numeroHijos: "1",
