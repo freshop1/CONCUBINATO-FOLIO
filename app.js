@@ -59,6 +59,15 @@ const FOLIOS_VALIDOS = {
     estadoEmision: "JALISCO",
     estatus: "CONSTANCIA VALIDADA"
     },
+   "96543678567123458754": {
+    folio: "96543678567123458754",
+    nombreConcubinos: "JULIAN HERNÁNDEZ HEREDIA Y VALERIA PRADO GUTIÉREZ",
+    direccionConcubinos: "ANA MARIA GALLAGA 4926 A , COLONIA NUEVA SANTA MARIA,TLAQUEPAQUE JALISCO",
+    tiempoConvivencia: "15 AÑOS",
+    numeroHijos: "1",
+    estadoEmision: "JALISCO",
+    estatus: "CONSTANCIA VALIDADA"
+    },
 };
 
 const folioInput = document.getElementById("folioInput");
