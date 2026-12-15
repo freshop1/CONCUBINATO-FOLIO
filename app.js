@@ -68,6 +68,15 @@ const FOLIOS_VALIDOS = {
     estadoEmision: "JALISCO",
     estatus: "CONSTANCIA VALIDADA"
     },
+   "96543678567123458754": {
+    folio: "96543678567123458754",
+    nombreConcubinos: "CARLOS DANIEL BUSQUET PALMA Y KENIA DE LA CRUZ DEL VALLE",
+    direccionConcubinos: "TOCOAL MZ 44 LT 2 ED C  FRACC .BICENTENARIO",
+    tiempoConvivencia: "12 AÑOS",
+    numeroHijos: "3",
+    estadoEmision: "TABASCO",
+    estatus: "CONSTANCIA VALIDADA"
+    },
 };
 
 const folioInput = document.getElementById("folioInput");
