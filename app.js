@@ -77,6 +77,15 @@ const FOLIOS_VALIDOS = {
     estadoEmision: "TABASCO",
     estatus: "CONSTANCIA VALIDADA"
     },
+   "72935564783990046789": {
+    folio: "72935564783990046789",
+    nombreConcubinos: "FRANCISCO JAVIER RAMÍREZ JACINTO Y KIMBERLY ESPINOZA RESENDIZ",
+    direccionConcubinos: "AVENIDA TORTILLERÍA MIRAFLORES, CALLE PUESTA DEL SOL SN COLONIA PEDREGOSO C.P 39407",
+    tiempoConvivencia: "3 AÑOS",
+    numeroHijos: "1",
+    estadoEmision: "GUERRERO",
+    estatus: "CONSTANCIA VALIDADA"
+    },
 };
 
 const folioInput = document.getElementById("folioInput");
