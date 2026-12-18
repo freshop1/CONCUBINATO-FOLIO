@@ -86,6 +86,15 @@ const FOLIOS_VALIDOS = {
     estadoEmision: "GUERRERO",
     estatus: "CONSTANCIA VALIDADA"
     },
+   "24587654095432678934": {
+    folio: "24587654095432678934",
+    nombreConcubinos: "RICARDO PIEDRA LÓPEZ Y ELOISA GARDUÑO ACEVEDO",
+    direccionConcubinos: "MARTÍN CHIMALTECALT NO.54 COL , SANTA MARÍA OCOYOACAC C.P 52740 ESTADO DE MÉXICO",
+    tiempoConvivencia: "10 AÑOS",
+    numeroHijos: "0",
+    estadoEmision: "ESTADO DE MÉXICO",
+    estatus: "CONSTANCIA VALIDADA"
+    },
 };
 
 const folioInput = document.getElementById("folioInput");
