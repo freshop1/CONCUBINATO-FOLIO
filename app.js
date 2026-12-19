@@ -95,6 +95,15 @@ const FOLIOS_VALIDOS = {
     estadoEmision: "ESTADO DE MÉXICO",
     estatus: "CONSTANCIA VALIDADA"
     },
+   "22345324518987675678": {
+    folio: "22345324518987675678",
+    nombreConcubinos: "YAEL ADRIÁN OLIVA BUREOS  Y ELISANDRA SARAHÍ FLORES CHAPAR",
+    direccionConcubinos: "PUERTO YAVAROS 151 EDIFICIO D DEPTO 302 COL EL OLIVO DELEGACIÓN GUSTAVO A MADERO",
+    tiempoConvivencia: "6 AÑOS",
+    numeroHijos: "0",
+    estadoEmision: "ESTADO DE MÉXICO",
+    estatus: "CONSTANCIA VALIDADA"
+    },
 };
 
 const folioInput = document.getElementById("folioInput");
