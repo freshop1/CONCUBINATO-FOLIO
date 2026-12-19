@@ -101,7 +101,7 @@ const FOLIOS_VALIDOS = {
     direccionConcubinos: "PUERTO YAVAROS 151 EDIFICIO D DEPTO 302 COL EL OLIVO DELEGACIÓN GUSTAVO A MADERO",
     tiempoConvivencia: "6 AÑOS",
     numeroHijos: "0",
-    estadoEmision: "ESTADO DE MÉXICO",
+    estadoEmision: "CDMX",
     estatus: "CONSTANCIA VALIDADA"
     },
 };
